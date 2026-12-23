@@ -1,0 +1,6 @@
+{
+  "name": "Uyg'on",
+  "description": "Shartli aqlli budilnik va ob-havo ilovasi: matematika misoli yoki buyum shtrix-kodini skanerlamaguncha ovoz o'chmaydi. To'liq telefonda ishlaydi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

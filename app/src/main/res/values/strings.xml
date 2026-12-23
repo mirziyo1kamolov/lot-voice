@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Uyg\'on</string>
+    <string name="channel_alarm_name">Budilnik signallari</string>
+    <string name="channel_alarm_desc">Majburiy shartli budilnik bildirishnomalari</string>
+    <string name="nav_alarms">Budilnik</string>
+    <string name="nav_weather">Ob-havo</string>
+    <string name="nav_stats">Natija</string>
+    <string name="nav_settings">Sozlama</string>
+    <string name="shortcut_uninstall_short">O\'chirish sababi?</string>
+    <string name="shortcut_uninstall_long">Nima uchun o\'chirmoqchisiz?</string>
+</resources>
